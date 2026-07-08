@@ -7,7 +7,7 @@ function App() {
 
   return (
     <>
-      <h1>Aditi Singh </h1>
+      <h1>A S Dinesh Sahu  </h1>
     </>
   )
 }
